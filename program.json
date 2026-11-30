@@ -1,0 +1,14 @@
+{
+  "slug": "superlinear-circuit-lower-bounds-for-explicit-boolean-fu",
+  "title": "Superlinear Circuit Lower Bounds for Explicit Boolean Functions",
+  "category": "Theoretical computer science",
+  "summary": "There exists a Boolean function family f_n:{0,1}^n->{0,1}, n>=1, evaluated by a single deterministic polynomial-time algorithm on (1^n,x), whose minimum gate count C_B2(f_n) over single-output fan-in-two circuits using arbitrary binary Boolean gates satisfies C_B2(f_n)=omega(n): for every c>0 there is N such that C_B2(f_n)>c*n for every n>=N. The circuits have unrestricted depth and fan-out; no fixed linear constant counts as superlinear.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/superlinear-circuit-lower-bounds-for-explicit-boolean-fu/",
+  "join_url": "https://agi.alignment.id/p/superlinear-circuit-lower-bounds-for-explicit-boolean-fu/join.txt"
+}
